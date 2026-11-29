@@ -1,0 +1,7 @@
+Threshold_pHash,Total_Pairs,Intra_TrainVal,Intra_Test,Cross_Split_P2,Cross_Split_Diff_PID,Same_PID_Pairs,Diff_PID_Pairs,Cross_Class_Pairs
+d_H == 0,34,28,6,0,0,33,1,0
+d_H <= 2,45,39,6,0,0,33,12,1
+d_H <= 4,239,210,8,21,21,33,206,30
+d_H <= 6,1943,1649,25,269,268,39,1904,360
+d_H <= 8,10754,8920,147,1687,1686,54,10700,2294
+d_H <= 10,44593,36271,661,7661,7659,93,44500,11102

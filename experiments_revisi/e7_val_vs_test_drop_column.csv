@@ -1,0 +1,5 @@
+Konfigurasi,Val_Acc (%),Val_F1 (%),Val_Delta_F1 (%),Test_Acc (%),Test_F1 (%),Test_Delta_F1 (%)
+Model Lengkap (6 Fitur GLCM),89.11,92.44,0.0,79.01,84.46,0.0
+"Tanpa Grup Kontras Lokal {Contrast, Dissimilarity, Homogeneity}",80.61,87.24,-5.2,69.23,78.43,-6.03
+"Tanpa Grup Keteraturan & Energi {ASM, Energy}",87.39,91.22,-1.22,77.08,83.2,-1.26
+Tanpa Grup Korelasi Linear {Correlation},87.97,91.6,-0.84,78.04,83.9,-0.56

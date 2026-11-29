@@ -1,0 +1,13 @@
+Protokol,Test_Norm_PIDs,Overlap_Norm_PIDs,Overlap_Norm_PID_Pct (%),Test_Pneu_PIDs,Overlap_Pneu_PIDs,Overlap_Pneu_PID_Pct (%),Test_Total_PIDs,Overlap_Total_PIDs,Overlap_Total_PID_Pct (%),Test_Imgs,Overlap_Norm_Imgs,Overlap_Pneu_Imgs,Overlap_Total_Imgs,Overlap_Total_Img_Pct (%),Catatan
+P1 (seed=42),313,34,10.86,646,511,79.1,959,545,56.83,1172,38,689,727,62.03,Prefix NORMAL2 dipertahankan; 34/313 Norm PID & 511/646 Pneu PID overlap
+P1 (seed=123),307,39,12.7,651,525,80.65,958,564,58.87,1172,45,705,750,63.99,Prefix NORMAL2 dipertahankan; 39/307 Norm PID & 525/651 Pneu PID overlap
+P1 (seed=456),306,30,9.8,640,509,79.53,946,539,56.98,1172,37,705,742,63.31,Prefix NORMAL2 dipertahankan; 30/306 Norm PID & 509/640 Pneu PID overlap
+P1 (seed=789),316,25,7.91,649,515,79.35,965,540,55.96,1172,26,690,716,61.09,Prefix NORMAL2 dipertahankan; 25/316 Norm PID & 515/649 Pneu PID overlap
+P1 (seed=2026),311,43,13.83,636,510,80.19,947,553,58.39,1172,49,692,741,63.23,Prefix NORMAL2 dipertahankan; 43/311 Norm PID & 510/636 Pneu PID overlap
+P1 (seed=101),310,39,12.58,650,520,80.0,960,559,58.23,1172,46,701,747,63.74,Prefix NORMAL2 dipertahankan; 39/310 Norm PID & 520/650 Pneu PID overlap
+P1 (seed=202),304,34,11.18,666,517,77.63,970,551,56.8,1172,42,677,719,61.35,Prefix NORMAL2 dipertahankan; 34/304 Norm PID & 517/666 Pneu PID overlap
+P1 (seed=303),313,27,8.63,641,500,78.0,954,527,55.24,1172,29,681,710,60.58,Prefix NORMAL2 dipertahankan; 27/313 Norm PID & 500/641 Pneu PID overlap
+P1 (seed=404),308,33,10.71,642,488,76.01,950,521,54.84,1172,39,672,711,60.67,Prefix NORMAL2 dipertahankan; 33/308 Norm PID & 488/642 Pneu PID overlap
+P1 (seed=505),308,35,11.36,644,505,78.42,952,540,56.72,1172,44,690,734,62.63,Prefix NORMAL2 dipertahankan; 35/308 Norm PID & 505/644 Pneu PID overlap
+P1 (10-Seed Mean ± SD),309.60 ± 3.69,33.90 ± 5.57,10.96 ± 1.83,646.50 ± 8.36,510.00 ± 10.59,78.89 ± 1.40,956.10 ± 7.77,543.90 ± 13.46,56.89 ± 1.33,1172.00 ± 0.00,39.50 ± 7.38,690.20 ± 11.30,729.70 ± 15.11,62.26 ± 1.29,Rata-rata & SD lintas 10 seed acak P1
+P2 (Resmi Kaggle - Prefix NORMAL2 Dipertahankan),225,0,0.0,202,170,84.16,427,170,39.81,624,0,320,320,51.28,320/624 citra uji (51.28%) berbagi personID. Catatan: naskah lama menyebut 341 (selisih +21 tidak terverifikasi di regex personID).

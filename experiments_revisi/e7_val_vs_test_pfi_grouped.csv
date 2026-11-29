@@ -1,0 +1,4 @@
+Kelompok Fitur,Val_F1_Drop_Mean (%),Val_F1_Drop_SD (%),Val_Acc_Drop_Mean (%),Test_F1_Drop_Mean (%),Test_F1_Drop_SD (%),Test_Acc_Drop_Mean (%)
+"Grup Kontras Lokal {Contrast, Dissimilarity, Homogeneity}",11.672,0.624,20.188,11.65,0.819,19.877
+"Grup Keteraturan & Energi {ASM, Energy}",5.293,0.423,9.513,5.358,0.509,10.064
+Grup Korelasi Linear {Correlation},4.977,0.54,8.472,4.909,0.657,8.226

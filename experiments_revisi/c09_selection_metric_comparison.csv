@@ -1,0 +1,17 @@
+Keluarga_Model,Metrik_Seleksi_CV5,Pemenang_Konfigurasi,CV5_F1 (%),CV5_MCC,CV5_BalAcc (%),CV5_ROC_AUC,Test_Acc (%),Test_Rec (%),Test_Spe (%),Test_F1 (%),Test_BalAcc (%),Test_MCC,Test_ROC_AUC
+SVM,F1-Score,"[SVM] RBF C=3000, gamma=0.1, cw=None",92.53,0.7299,87.8,0.9326,79.81,92.56,58.55,85.14,75.56,0.56,0.7792
+SVM,MCC,"[SVM] RBF C=3000, gamma=0.1, cw=None",92.53,0.7299,87.8,0.9326,79.81,92.56,58.55,85.14,75.56,0.56,0.7792
+SVM,Balanced Accuracy,"[SVM] RBF C=300, gamma=0.1, cw=balanced",90.85,0.7194,89.22,0.9352,79.97,87.69,67.09,84.55,77.39,0.5647,0.8296
+SVM,ROC-AUC,"[SVM] RBF C=300, gamma=0.1, cw=balanced",90.85,0.7194,89.22,0.9352,79.97,87.69,67.09,84.55,77.39,0.5647,0.8296
+Random Forest,F1-Score,"[Random Forest] n=100, md=20, msl=2, cw=None",91.58,0.6883,85.32,0.9307,77.88,92.31,53.85,83.92,73.08,0.516,0.8654
+Random Forest,MCC,"[Random Forest] n=300, md=20, msl=1, cw=balanced",91.31,0.7149,88.33,0.9319,79.17,89.23,62.39,84.26,75.81,0.5447,0.8658
+Random Forest,Balanced Accuracy,"[Random Forest] n=300, md=10, msl=4, cw=balanced",90.38,0.7064,88.58,0.9307,79.81,87.18,67.52,84.37,77.35,0.5618,0.8679
+Random Forest,ROC-AUC,"[Random Forest] n=300, md=None, msl=2, cw=balanced",90.98,0.7099,88.28,0.9332,79.33,88.21,64.53,84.21,76.37,0.5493,0.8692
+KNN,F1-Score,"[KNN] k=11, weights=distance, metric=euclidean",91.65,0.7103,87.43,0.9236,78.69,90.51,58.97,84.15,74.74,0.5333,0.8476
+KNN,MCC,"[KNN] k=25, weights=distance, metric=euclidean",91.35,0.7108,87.9,0.9268,78.85,89.49,61.11,84.1,75.3,0.5372,0.8586
+KNN,Balanced Accuracy,"[KNN] k=25, weights=distance, metric=euclidean",91.35,0.7108,87.9,0.9268,78.85,89.49,61.11,84.1,75.3,0.5372,0.8586
+KNN,ROC-AUC,"[KNN] k=65, weights=distance, metric=euclidean",90.63,0.6926,87.18,0.9278,79.97,88.97,64.96,84.74,76.97,0.5633,0.8663
+Keseluruhan (Best Across Families),F1-Score,"[SVM] RBF C=3000, gamma=0.1, cw=None",92.53,0.7299,87.8,0.9326,79.81,92.56,58.55,85.14,75.56,0.56,0.7792
+Keseluruhan (Best Across Families),MCC,"[SVM] RBF C=3000, gamma=0.1, cw=None",92.53,0.7299,87.8,0.9326,79.81,92.56,58.55,85.14,75.56,0.56,0.7792
+Keseluruhan (Best Across Families),Balanced Accuracy,"[SVM] RBF C=300, gamma=0.1, cw=balanced",90.85,0.7194,89.22,0.9352,79.97,87.69,67.09,84.55,77.39,0.5647,0.8296
+Keseluruhan (Best Across Families),ROC-AUC,"[SVM] RBF C=300, gamma=0.1, cw=balanced",90.85,0.7194,89.22,0.9352,79.97,87.69,67.09,84.55,77.39,0.5647,0.8296

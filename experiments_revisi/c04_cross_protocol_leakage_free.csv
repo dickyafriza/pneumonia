@@ -1,0 +1,15 @@
+Skema,Model,N_Train,N_Test,Leak_PIDs,Leak_Test_Imgs,Accuracy (%),Precision (%),Sensitivity (%),Specificity (%),F1-Score (%),Balanced Acc (%),MCC,ROC-AUC
+P2 Train (Full 5232) -> P2 Test (624) [Resmi Kaggle],"SVM Tuned (RBF, C=100)",5232,624,170,320,79.33,79.06,91.03,59.83,84.62,75.43,0.5481,0.7897
+P2 Train (Full 5232) -> P2 Test (624) [Resmi Kaggle],Soft Voting Ensemble,5232,624,170,320,79.17,78.14,92.56,56.84,84.74,74.7,0.5455,0.862
+P2 Train (Zero-Overlap) -> P2 Test (624) [Bebas Bocor],"SVM Tuned (RBF, C=100)",4775,624,0,0,78.85,79.19,89.74,60.68,84.13,75.21,0.5371,0.7858
+P2 Train (Zero-Overlap) -> P2 Test (624) [Bebas Bocor],Soft Voting Ensemble,4775,624,0,0,78.85,78.41,91.28,58.12,84.36,74.7,0.5372,0.8612
+P2 Train (Unfiltered) -> P3 Test (870) [Bocor],"SVM Tuned (RBF, C=100)",5232,908,430,860,89.54,94.57,91.03,85.36,92.76,88.19,0.7408,0.9322
+P2 Train (Unfiltered) -> P3 Test (870) [Bocor],Soft Voting Ensemble,5232,908,430,860,92.51,95.32,94.47,87.03,94.89,90.75,0.8086,0.963
+P2 Train (Zero-Overlap) -> P3 Test (870) [Bebas Bocor],"SVM Tuned (RBF, C=100)",4435,908,0,0,88.88,94.1,90.58,84.1,92.31,87.34,0.7243,0.9204
+P2 Train (Zero-Overlap) -> P3 Test (870) [Bebas Bocor],Soft Voting Ensemble,4435,908,0,0,88.33,93.24,90.73,81.59,91.97,86.16,0.707,0.9326
+P3 Train (Unfiltered) -> P2 Test (624) [Bocor],"SVM Tuned (RBF, C=100)",4948,624,358,513,85.26,84.65,93.33,71.79,88.78,82.56,0.6812,0.8929
+P3 Train (Unfiltered) -> P2 Test (624) [Bocor],Soft Voting Ensemble,4948,624,358,513,86.7,84.81,95.9,71.37,90.01,83.63,0.7153,0.9565
+P3 Train (Zero-Overlap) -> P2 Test (624) [Bebas Bocor],"SVM Tuned (RBF, C=100)",4063,624,0,0,79.33,79.59,90.0,61.54,84.48,75.77,0.5481,0.7788
+P3 Train (Zero-Overlap) -> P2 Test (624) [Bebas Bocor],Soft Voting Ensemble,4063,624,0,0,78.21,78.1,90.51,57.69,83.85,74.1,0.5223,0.8542
+P3 Train (4986) -> P3 Test (870) [Intra-Protokol Ketat],"SVM Tuned (RBF, C=100)",4948,908,0,0,88.77,94.93,89.54,86.61,92.15,88.07,0.7283,0.9288
+P3 Train (4986) -> P3 Test (870) [Intra-Protokol Ketat],Soft Voting Ensemble,4948,908,0,0,88.55,93.8,90.43,83.26,92.09,86.85,0.7155,0.9407

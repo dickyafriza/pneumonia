@@ -1,0 +1,20 @@
+Tahap / Model,N_Repeats,Mean (ms),SD (ms),Median (ms),IQR (ms),P95 (ms),Lingkungan
+1. Pra-pengolahan (Load Grayscale + Resize 150x150),200,7.5283,5.2734,5.7831,5.6609,16.5756,Darwin arm64 | Python 3.14.3
+"2. Ekstraksi GLCM-6 (Ng=256, 4 sudut)",200,10.4408,0.9245,10.3062,0.2226,10.7304,Darwin arm64 | Python 3.14.3
+3. Total Pra-pengolahan + Ekstraksi GLCM-6,200,17.9691,5.4475,16.0885,5.8177,29.7263,Darwin arm64 | Python 3.14.3
+"4. Inferensi Model Only: SVM Tuned (RBF, C=100)",200,0.1328,0.0018,0.1327,0.0015,0.1348,Darwin arm64 | Python 3.14.3
+"5. End-to-End Total: SVM Tuned (RBF, C=100)",200,18.1019,5.4474,16.2212,5.8135,29.8591,Darwin arm64 | Python 3.14.3
+4. Inferensi Model Only: SVM Tuned (class_weight='balanced'),200,0.1402,0.0023,0.1398,0.0015,0.1443,Darwin arm64 | Python 3.14.3
+5. End-to-End Total: SVM Tuned (class_weight='balanced'),200,18.1093,5.4475,16.2316,5.818,29.8659,Darwin arm64 | Python 3.14.3
+4. Inferensi Model Only: Random Forest Tuned (n=300),200,7.046,0.2009,7.0275,0.1809,7.2377,Darwin arm64 | Python 3.14.3
+5. End-to-End Total: Random Forest Tuned (n=300),200,25.015,5.4595,23.191,5.6986,36.7331,Darwin arm64 | Python 3.14.3
+4. Inferensi Model Only: KNN Tuned (k=11),200,0.2948,0.9245,0.2286,0.0045,0.238,Darwin arm64 | Python 3.14.3
+5. End-to-End Total: KNN Tuned (k=11),200,18.2639,5.4989,16.3713,5.9273,29.9541,Darwin arm64 | Python 3.14.3
+4. Inferensi Model Only: Logistic Regression (C=1.0),200,0.1026,0.002,0.1026,0.002,0.1051,Darwin arm64 | Python 3.14.3
+5. End-to-End Total: Logistic Regression (C=1.0),200,18.0717,5.4475,16.1895,5.815,29.8313,Darwin arm64 | Python 3.14.3
+4. Inferensi Model Only: HistGradientBoosting (d=None),200,7.6251,5.3511,6.2307,3.5299,14.6801,Darwin arm64 | Python 3.14.3
+5. End-to-End Total: HistGradientBoosting (d=None),200,25.5941,7.3299,23.823,7.6696,38.0695,Darwin arm64 | Python 3.14.3
+4. Inferensi Model Only: Soft Voting (3 Model: SVM+RF+KNN),200,7.3201,1.3267,7.0815,0.1549,7.6871,Darwin arm64 | Python 3.14.3
+5. End-to-End Total: Soft Voting (3 Model: SVM+RF+KNN),200,25.2892,5.5393,23.4111,6.2054,37.0056,Darwin arm64 | Python 3.14.3
+4. Inferensi Model Only: Expanded Soft Voting (5 Model),200,24.9641,5.9753,22.8361,7.216,33.5713,Darwin arm64 | Python 3.14.3
+5. End-to-End Total: Expanded Soft Voting (5 Model),200,42.9332,8.168,41.0,9.2111,58.9632,Darwin arm64 | Python 3.14.3
